@@ -2,6 +2,12 @@
 
 # SmartBill India
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="smartbill-app — A fast, serverless single-page GST billing and invoicing app for Indian businesses, with local IndexedDB storage." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
@@ -33,7 +39,6 @@
 </div>
 
 ---
-
 
 [![License: Dual](https://img.shields.io/badge/License-Custom%20Dual-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-1.0.0-brightgreen.svg)](CHANGELOG.md)
@@ -85,7 +90,6 @@ These instructions will guide you through setting up and using the SmartBill app
 
 OR
 See it live in action here -> [![Live Demo](https://img.shields.io/badge/live%20demo-open-059669)](https://drsamonline.github.io/smartbill-app/play/)
-
 
 ### 🛠️ Usage
 
