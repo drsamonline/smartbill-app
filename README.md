@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="smartbill-app — A fast, serverless single-page GST billing and invoicing app for Indian businesses, with local IndexedDB storage." width="100%">
+  <img src="assets/readme/card.svg" alt="smartbill-app: A fast, serverless single-page GST billing and invoicing app for Indian businesses, with local IndexedDB storage." width="100%">
 </p>
 <!-- visual:end -->
 
