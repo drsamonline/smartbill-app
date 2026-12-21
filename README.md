@@ -50,6 +50,8 @@
 
 ---
 
+**Licence:** Free for Personal and Single-Business Use (see `LICENSE`).
+
 ## ✨ Features
 
 - **100% Mobile Responsive:** Designed with a mobile-first approach using Tailwind CSS. Seamlessly switch between creating invoices on a desktop, tablet, or smartphone.
