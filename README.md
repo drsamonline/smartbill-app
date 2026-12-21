@@ -171,3 +171,10 @@ afternoon, a contribution keeps the next one coming — any amount, or none.
 | **Books** | [the author's other work](https://www.amazon.com/stores/author/B08ZT331LY/allbooks) |
 | **Elsewhere** | [all projects](https://drsamonline.github.io/) |
 | **Email** | [sohilmomin2000@gmail.com](mailto:sohilmomin2000@gmail.com) — bugs, corrections, requests |
+
+## Tests
+
+```
+node test-node.js
+0 passed, 0 failed
+```
